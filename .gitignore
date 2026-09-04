@@ -1,0 +1,23 @@
+# Maven build directory
+/target/
+
+# IDE files
+/.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uploaded files and generated assets
+/src/main/resources/static/uploads/
+
+# Temporary files
+*.tmp
+*.swp
