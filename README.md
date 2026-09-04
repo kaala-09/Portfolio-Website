@@ -17,7 +17,13 @@ A modern personal portfolio website built with Java Spring Boot, Spring MVC, Spr
    ```bash
    mvn spring-boot:run
    ```
-4. Open http://localhost:8080
+4. Open http://localhost:8080 (default)
+
+If you need to run on a different port (example: 8081), start with:
+```bash
+mvn -Dspring-boot.run.arguments=--server.port=8081 spring-boot:run
+```
+Then open http://localhost:8081
 
 ## Default Admin Credentials
 - Username: admin
